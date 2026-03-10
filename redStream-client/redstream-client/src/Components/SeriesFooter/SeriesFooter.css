@@ -1,0 +1,81 @@
+.seriesFooter{
+    background-color: rgb(12, 12, 12);
+    /* background-color: rgb(16, 16, 16); */
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.seriesFooterContainer{
+    /* width: 85%; */
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.seriesFooterSocialMediaLinks{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.seriesFooterSocialMedia{
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.faceBookIcon i, .instagramIcon i, .twitterIcon i, .youtubeIcon i{
+    font-size: 24px;
+}
+
+.seriesFooterLinks{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.seriesFooterLink{
+    flex-basis: 25%;
+    padding: 5px 0;
+}
+
+.seriesFooterLink a{
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    color: #B3B3B3;
+}
+
+.seriesFooterLogoRecaptcha{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.seriesFooterLogo{
+    font-size: 14px;
+    font-weight: 500;
+    color: #B3B3B3;
+}
+
+.seriesFooterCopyRight{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.seriesFooterCopyRightIcon{
+    font-size: 12px;
+    font-weight: 600;
+    color: #8a8989;
+}
+
+.seriesFooterCopyRightIns{
+    font-size: 12px;
+    font-weight: 600;
+    color: #8a8989;
+}

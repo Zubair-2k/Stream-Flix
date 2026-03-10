@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.moviesNavbar{
+    padding: 5px 25px;
+    /* background: linear-gradient(180deg, #111111e1 0%, #131313b7 10%, #13131300 100%); */
+    background-color: rgba(14, 14, 14, 0.882);
+}
+
+.moviesNavbarContainer{
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.moviesNavbarContext1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+}
+
+.moviesNavbarTextLogo{
+    width: 150px;
+    cursor: pointer;
+}
+
+.moviesNavbarTextLogoImg{
+    width: 100%;
+}
+
+.moviesNavbarContent{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+
+.moviesNavbarText{
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.moviesNavbarText:hover{
+    font-weight: 700;
+}
+
+.moviesNavbarContext2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.moviesNavbarSearchIcon i{
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.moviesNavbarChildrenText{
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.moviesNavbarNotification{
+    position: relative; 
+}
+
+.badge{
+    position: absolute;
+    background-color: red;
+    width: 15px;
+    height: 15px;
+    font-size: 12px;
+    border: none;
+    border-radius: 50px;
+    text-align: center;
+    top: -5px;
+    right: -5px;
+}
+
+.moviesNavbarNotificationIcon i{
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.moviesNavbarProfile{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.moviesNavbarProfileImg{
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+}
+
+.moviesNavbarProfileImgField{
+    width: 100%;
+    border-radius: 5px;
+}
+
+.moviesNavbarAngleDown i{
+    font-size: 12px;
+    cursor: pointer;
+}

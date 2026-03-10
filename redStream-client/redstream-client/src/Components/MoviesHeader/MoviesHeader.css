@@ -1,0 +1,231 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.moviesHeader{
+    position: relative;
+    height: 100vh;
+    overflow-x: hidden;
+    /* overflow-y: scroll; */
+    scroll-behavior: smooth;
+    background: url("THALAPATHY_VIJAY_LEO_Enchaned.png") no-repeat;
+    background-size: cover;
+}
+
+.moviesHeaderHeadingGenres{
+    margin: 0 50px;
+    padding: 10px 40px;
+    display: flex;
+    /* align-items: center; */
+    gap: 50px;
+}
+
+.moviesHeaderHeading{
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.moviesHeaderGenres{
+    padding: 10px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.moviesHeaderGenresContent{
+    
+    padding: 10px;
+    background-color: rgba(6, 6, 6, 0.862);
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    gap: 30px;
+    display: none;
+}
+
+.moviesHeaderGenresValue p{
+    padding: 3px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.moviesHeaderGenresDropDown{
+    max-width: 100px;
+    padding: 5px 10px;
+    background-color: black;
+    border: 1px solid white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.moviesHeaderGenresDropDownText{
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.moviesHeaderGenresDropDownIcon{
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.moviesHeaderMovieTitlePlayInfo{
+    position: absolute;
+    bottom: 80px;
+    left: 60px;
+    background-color: transparent;
+    max-width: 600px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    gap: 40px;
+}
+
+.moviesHeaderMovieTitleDesc{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+}
+
+.moviesHeaderMovieTitle{
+    width: 230px;
+    padding: 0 50px 10px 0;
+}
+
+.moviesHeaderMovieTitleImg{
+    width: 100%;
+}
+
+.moviesHeaderMovieDesc{
+    font-size: 17px;
+    word-spacing: 1px;
+    letter-spacing: 1px;
+    font-weight: 500;
+    /* line-height: 21px; */
+}
+
+.moviesHeaderPlayInfoContainer{
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    gap: 10px;
+}
+
+.moviesHeaderPlayContainer{
+    padding: 10px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background-color: rgba(128, 128, 128, 0.596);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.moviesHeaderPlayContainer:hover{
+    background-color: rgb(221, 221, 221);
+}
+
+.moviesHeaderPlayContainer:hover .moviesHeaderPlayIcon i,.moviesHeaderPlayContainer:hover .moviesHeaderPlayText{
+    color: rgb(14, 14, 14);
+}
+
+.moviesHeaderPlayIcon i{
+    font-size: 25px;
+}
+
+.moviesHeaderPlayText{
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.moviesHeaderInfoContainer{
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background-color: rgba(128, 128, 128, 0.596);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.moviesHeaderInfoContainer:hover{
+    background-color: rgb(221, 221, 221);
+}
+
+.moviesHeaderInfoContainer:hover .moviesHeaderInfoIcon i,.moviesHeaderInfoContainer:hover .moviesHeaderInfoText{
+    color: rgb(14, 14, 14);
+}
+
+.moviesHeaderInfoIcon i{
+    font-size: 25px;
+}
+
+.moviesHeaderInfoText{
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.moviesHeaderVolumeCensorContainer{
+    position: absolute;
+    bottom: 120px;
+    right: -135px;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    animation: moviesHeaderCensorCode 0.4s linear 1.2s forwards;
+}
+
+@keyframes moviesHeaderCensorCode {
+    0%{
+        right: -135px;
+    }
+
+    100%{
+        right: 0;
+    }
+}
+
+.moviesHeaderVolumeIcon{
+    padding: 10px;
+    border: 1px solid rgb(169, 168, 168);
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.moviesHeaderVolumeIcon:hover{
+    background-color: rgb(221, 221, 221);
+}
+
+.moviesHeaderVolumeIcon:hover i{
+    color: rgb(14, 14, 14);
+}
+
+.moviesHeaderVolumeIcon i{
+    font-size: 17px;
+}
+
+.moviesHeaderCensorContainer{
+    padding: 1px 0;
+    background-color: transparent;
+    border-left: 3px solid rgb(220, 220, 220);
+}
+
+.moviesHeaderCensorContent{
+    background-color: rgba(56, 56, 56, 0.385);
+    padding: 10px 50px 10px 15px;
+}
+
+.moviesHeaderCensorValue{
+    font-size: 18px;
+    font-weight: 500;
+}

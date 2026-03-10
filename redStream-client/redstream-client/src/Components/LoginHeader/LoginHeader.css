@@ -1,0 +1,105 @@
+.LoginHeader{
+    height: 100vh;
+    background: url("netflixLoginBg_Enchaned.jpg") no-repeat;
+    background-size: cover;
+}
+
+.loginHeaderContainer{
+    background-color: rgba(0, 0, 0, 0.686);
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    padding: 187px 0;
+    gap: 30px;
+}
+
+.loginHeaderText{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.loginHeaderText1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 60px;
+    font-weight: 900;
+    width: 600px;
+    text-align: center;
+    line-height: 70px;
+    letter-spacing: 1px;
+}
+
+.loginHeaderText2{
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.getStarted{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.getStartedSummary{
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.getStartedEmail{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.getStartedEmailContainer{
+    width: 60%;
+}
+
+.getStartedEmailInput{
+    padding: 15px 0px 15px 20px;
+    width: 100%;
+    height: 30px;
+    border-radius: 5px;
+    border: 1px solid grey;
+    background-color: rgba(20, 19, 19, 0.708);
+}
+
+.getStartedEmailInput::placeholder{
+    font-family: "Poppins", sans-serif;
+    color: rgb(177, 177, 177);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.getStartedBtn{
+    padding: 15px 20px;
+    font-size: 25px;
+    font-weight: 600;
+    width: 35%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    background-color: #fd000d;;
+    border: none;
+    border-radius: 5px;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.getStartedBtn:hover{
+    background-color: #C11119;
+}
+
+.getStartedBtn span{
+    font-size: 25px;
+    font-weight: 100;
+}

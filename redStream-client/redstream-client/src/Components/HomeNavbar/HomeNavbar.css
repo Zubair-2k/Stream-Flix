@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.homeNavbar{
+    padding: 10px 25px;
+    background: linear-gradient(180deg, #111111e1 0%, #131313b7 10%, #13131300 100%);
+}
+
+.homeNavbarContainer{
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.homeNavbarContext1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+}
+
+.homeTextLogo{
+    width: 150px;
+    cursor: pointer;
+}
+
+.homeTextLogoImg{
+    width: 100%;
+}
+
+.homeNavbarContent{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+
+.homeNavbarText{
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.homeNavbarText:hover{
+    font-weight: 700;
+}
+
+.homeNavbarContext2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.homeNavbarSearchIcon i{
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.childrenText{
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.notification{
+    position: relative; 
+}
+
+.badge{
+    position: absolute;
+    background-color: red;
+    width: 15px;
+    height: 15px;
+    font-size: 12px;
+    border: none;
+    border-radius: 50px;
+    text-align: center;
+    top: -5px;
+    right: -5px;
+}
+
+.homeNavbarNotificationIcon i{
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.homeProfile{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.homeProfileImg{
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+}
+
+.homeProfileImgField{
+    width: 100%;
+    border-radius: 5px;
+}
+
+.angleDown i{
+    font-size: 12px;
+    cursor: pointer;
+}

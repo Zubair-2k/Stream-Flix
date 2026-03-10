@@ -1,0 +1,81 @@
+.moviesFooter{
+    background-color: rgb(12, 12, 12);
+    /* background-color: rgb(16, 16, 16); */
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moviesFooterContainer{
+    /* width: 85%; */
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.moviesFooterSocialMediaLinks{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.moviesFooterSocialMedia{
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.faceBookIcon i, .instagramIcon i, .twitterIcon i, .youtubeIcon i{
+    font-size: 24px;
+}
+
+.moviesFooterLinks{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.moviesFooterLink{
+    flex-basis: 25%;
+    padding: 5px 0;
+}
+
+.moviesFooterLink a{
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    color: #B3B3B3;
+}
+
+.moviesFooterLogoRecaptcha{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.moviesFooterLogo{
+    font-size: 14px;
+    font-weight: 500;
+    color: #B3B3B3;
+}
+
+.moviesFooterCopyRight{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.moviesFooterCopyRightIcon{
+    font-size: 12px;
+    font-weight: 600;
+    color: #8a8989;
+}
+
+.moviesFooterCopyRightIns{
+    font-size: 12px;
+    font-weight: 600;
+    color: #8a8989;
+}

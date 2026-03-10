@@ -1,0 +1,9 @@
+.loginNavbar{
+    background-color: transparent;
+    padding: 1em 10em;
+    border-bottom: 1px solid rgba(83, 83, 83, 0.431);
+}
+
+.loginTextLogoImg{
+    width: 220px;
+}

@@ -1,0 +1,234 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.seriesHeader{
+    position: relative;
+    height: 100vh;
+    overflow-x: hidden;
+    /* overflow-y: scroll; */
+    scroll-behavior: smooth;
+    background: url("Stranger_Things_Season_5_Header_Enchanced.jpg") no-repeat;
+    /* background: url("stranger_things_S5_Header_2.jpg") no-repeat; */
+    background-size: cover;
+}
+
+
+.seriesHeaderHeadingGenres{
+    margin: 0 50px;
+    padding: 10px 40px;
+    display: flex;
+    /* align-items: center; */
+    gap: 50px;
+}
+
+.seriesHeaderHeading{
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.seriesHeaderGenres{
+    padding: 10px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.seriesHeaderGenresContent{
+    
+    padding: 10px;
+    background-color: rgba(6, 6, 6, 0.862);
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    gap: 30px;
+    display: none;
+}
+
+.seriesHeaderGenresValue p{
+    padding: 3px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.seriesHeaderGenresDropDown{
+    max-width: 100px;
+    padding: 5px 10px;
+    background-color: black;
+    border: 1px solid white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.seriesHeaderGenresDropDownText{
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.seriesHeaderGenresDropDownIcon{
+    font-size: 10px;
+    font-weight: 600;
+}
+
+
+.seriesHeaderMovieTitlePlayInfo{
+    position: absolute;
+    bottom: 80px;
+    left: 60px;
+    background-color: transparent;
+    max-width: 600px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    gap: 10px;
+}
+
+.seriesHeaderMovieTitleDesc{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+}
+
+.seriesHeaderMovieTitle{
+    width: 300px;
+    padding: 0 50px 10px 0;
+}
+
+.seriesHeaderMovieTitleImg{
+    width: 100%;
+}
+
+.seriesHeaderMovieDesc{
+    font-size: 17px;
+    word-spacing: 1px;
+    letter-spacing: 1px;
+    font-weight: 500;
+    /* line-height: 21px; */
+}
+
+.seriesHeaderPlayInfoContainer{
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    gap: 10px;
+}
+
+.seriesHeaderPlayContainer{
+    padding: 10px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background-color: rgba(128, 128, 128, 0.596);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.seriesHeaderPlayContainer:hover{
+    background-color: rgb(221, 221, 221);
+}
+
+.seriesHeaderPlayContainer:hover .seriesHeaderPlayIcon i,.seriesHeaderPlayContainer:hover .seriesHeaderPlayText{
+    color: rgb(14, 14, 14);
+}
+
+.seriesHeaderPlayIcon i{
+    font-size: 25px;
+}
+
+.seriesHeaderPlayText{
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.seriesHeaderInfoContainer{
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background-color: rgba(128, 128, 128, 0.596);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.seriesHeaderInfoContainer:hover{
+    background-color: rgb(221, 221, 221);
+}
+
+.seriesHeaderInfoContainer:hover .seriesHeaderInfoIcon i,.seriesHeaderInfoContainer:hover .seriesHeaderInfoText{
+    color: rgb(14, 14, 14);
+}
+
+.seriesHeaderInfoIcon i{
+    font-size: 25px;
+}
+
+.seriesHeaderInfoText{
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.seriesHeaderVolumeCensorContainer{
+    position: absolute;
+    bottom: 120px;
+    right: -135px;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    animation: seriesHeaderCensorCode 0.4s linear 1.2s forwards;
+}
+
+@keyframes seriesHeaderCensorCode {
+    0%{
+        right: -135px;
+    }
+
+    100%{
+        right: 0;
+    }
+}
+
+.seriesHeaderVolumeIcon{
+    padding: 10px;
+    border: 1px solid rgb(169, 168, 168);
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.seriesHeaderVolumeIcon:hover{
+    background-color: rgb(221, 221, 221);
+}
+
+.seriesHeaderVolumeIcon:hover i{
+    color: rgb(14, 14, 14);
+}
+
+.seriesHeaderVolumeIcon i{
+    font-size: 17px;
+}
+
+.seriesHeaderCensorContainer{
+    padding: 1px 0;
+    background-color: transparent;
+    border-left: 3px solid rgb(220, 220, 220);
+}
+
+.seriesHeaderCensorContent{
+    background-color: rgba(56, 56, 56, 0.385);
+    padding: 10px 50px 10px 15px;
+}
+
+.seriesHeaderCensorValue{
+    font-size: 18px;
+    font-weight: 500;
+}

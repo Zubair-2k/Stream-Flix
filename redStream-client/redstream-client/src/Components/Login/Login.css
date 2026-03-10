@@ -1,0 +1,300 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.login{
+    background: linear-gradient(180deg, #3a0000 0%, #220000 40%, #1a0000 60%, #020000 100%);
+    height: 100vh;
+}
+
+.loginEmail{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.loginEmailContainer{
+    padding: 40px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 450px;
+    /* gap: 60px; */
+}
+
+.notVerifiedNotification{
+    padding: 20px 30px;
+    background-color: rgb(11, 56, 160);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border-radius: 5px;
+}
+
+
+.notVerifiedNotification i{
+    font-size: 25px;
+}
+
+.notVerifiedNotificationText{
+    font-weight: 500;
+}
+
+.emailContainer{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: ; */
+    gap: 20px;
+}
+
+.emailHeader{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.emailHeader1{
+    /* font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; */
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.emailHeader2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 19px;
+    color: rgb(160, 160, 160);
+    font-weight: 100;
+}
+
+.emailBoxContext{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* justify-content: center; */
+    /* align-items: center; */
+}
+
+.emailInputContainer{
+    /* background-color: green; */
+    /* padding: 15px 10px; */
+
+    padding: 10px 5px;
+    background-color: rgb(20, 19, 19);
+    border-radius: 5px;
+}
+
+.emailInput{
+    padding: 10px 5px 10px 10px;
+    width: 95%;
+    background-color: rgb(20, 19, 19);
+    border: none;
+    outline: none;
+}
+
+.emailInput::placeholder{
+    font-family: "Poppins", sans-serif;
+    color: rgb(177, 177, 177);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.emailBtn{
+    padding: 15px;
+    background-color: red;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.getHelp a{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+.footerLoginRecaptchaIns{
+    font-size: 13px;
+    color: #8a8989;
+    font-weight: 600;
+}
+
+/* Link Email Container */
+
+.linkEmail{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.linkEmailContainer{
+    padding: 40px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    max-width: 450px;
+}
+
+.linkEmailContext{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.linkEmailHeader{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.linkEmailHeader1{
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.linkEmailHeader2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 18px;
+    color: rgb(160, 160, 160);
+    /* font-weight: 100; */
+}
+
+.confirmEmailContainer{
+    background-color: rgba(137, 141, 137, 0.445);
+    padding: 15px 20px;
+    border: none;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.confirmEmailId{
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.confirmEmailContainer a{
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.linkEmailCheckIns{
+    font-size: 14px;
+    color: #8a8989;
+    font-weight: 600;
+}
+
+.linkEmailGetHelp a{
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Link Email Code */
+
+.linkEmailCode{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.linkEmailCodeContainer{
+    padding: 40px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    max-width: 450px;
+}
+
+.linkEmailCodeContext{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.linkEmailCodeHeader{
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 35px;
+}
+
+.confirmEmailCodeContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.confirmEmailCodeContext{
+    background-color: rgba(137, 141, 137, 0.445);
+    padding: 15px 20px;
+    border: none;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.confirmEmailIdCode{
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.confirmEmailCodeContext a{
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.confirmCodeContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.confirmCodeContext{
+    height: 60px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.confirmCodeInput{
+    max-width: 50px;
+    height: 100%;
+}
+
+.confirmCodeInputField{
+    padding: 10px;
+    text-align: center;
+    width: 70%;
+    height: 70%;
+    font-size: 20px;
+    border: 1px solid grey;
+    border-radius: 5px;
+    background-color: rgba(20, 19, 19, 0.708);
+}
+
+.confirmCodeDetails{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.expireCode{
+    font-size: 13px;
+    color: #8a8989;
+    font-weight: 600;
+}
+
+.getCodeQues{
+    font-size: 13px;
+    color: #8a8989;
+    font-weight: 600;
+}
+
+.linkEmailCodeGetHelp a{
+    text-decoration: none;
+    font-weight: 500;
+}
